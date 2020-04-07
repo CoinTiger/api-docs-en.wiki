@@ -6,8 +6,8 @@ CoinTiger provides stable and secure APIs. You can get the latest market data an
 
 | Request type | Request address                                              | foundation                 |
 | ------------ | ------------------------------------------------------------ | -------------------------- |
-| https        | Trading_Macro_v2 = https://api.cointiger.com/exchange/trading/api/v2 | new verision of trading    |
-| https        | Trading_Macro = https://api.cointiger.com/exchange/trading   | history version of trading |
+| https        | Trading_Macro_v2 = https://api.cointiger.com/exchange/trading/api/v2 | new verision of trading(Recommended)    |
+| https        | Trading_Macro = https://api.cointiger.com/exchange/trading   | history version of trading(Deprecated) |
 | https        | Market_Macro = https://api.cointiger.com/exchange/trading/api/market | market information         |
 | websocket    | wss://api.cointiger.com/exchange-market/ws                   |                            |
 
