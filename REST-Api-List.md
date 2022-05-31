@@ -26,7 +26,7 @@ Uses need to sign with API KEY and API Secret applied on CoinTiger, when using P
 | Create order                                                | POST {Trading_Macro_v2}/order              | [Check](/cointiger/api-docs-en/wiki/Create-Order-(V2))       |
 | Cancel bunch of orders                                      | POST {Trading_Macro_v2}/order/batch_cancel | [Check](/cointiger/api-docs-en/wiki/Bulk-cancel-orders（V2）) |
 | Check current orders and history orders                     | GET {Trading_Macro_v2}/order/orders        | [Check](/cointiger/api-docs-en/wiki/query-for-the-current-commission,-history-commision-(V2)) |
-| Check current transaction data and history transaction data | GET {Trading_Macro_v2}/order/match_results | [Check](/cointiger/api-docs-en/wiki/Get-The-Transaction-Record-(V2)) |
+| Check current transaction data and history transaction data | GET {Trading_Macro_v2}/order/match_results/v2 | [Check](/cointiger/api-docs-en/wiki/Get-The-Transaction-Record-(V2)) |
 | Check transaction details                                   | GET {Trading_Macro_v2}/order/make_detail   | [Check](/cointiger/api-docs-en/wiki/check-the-transaction-details-of-order-(V2)) |
 | Check orders information                                    | GET {Trading_Macro_v2}/order/details       | [Check](/cointiger/api-docs-en/wiki/check-the-transaction-details-of-order-(V2)) |
 | Check balance                                               | GET {Trading_Macro}/api/user/balance       | [Check](/cointiger/api-docs-en/wiki/Trading-Get-The-Fund-Information) |
